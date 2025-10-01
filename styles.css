@@ -1,0 +1,73 @@
+.logo {
+  border-radius: 50px;
+  width: 100px;
+}
+
+header {
+  background-color: aqua;
+  padding: 20px;
+  display: flex;
+}
+
+.body {
+  margin: 0px;
+}
+
+h1 {
+  font-family: "Courier New", Courier, monospace;
+}
+
+.header-left {
+  display: flex;
+  gap: 40px;
+  align-items: center;
+}
+
+.header-right {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+footer {
+  background-color: slateblue;
+  padding: 20px;
+  gap: 30px;
+}
+
+.footertexti {
+  text-align: center;
+}
+
+main {
+  padding: 20px;
+  background-color: mediumpurple;
+}
+
+section {
+  margin: 10px;
+  background-color: floralwhite;
+}
+
+.listar {
+  display: flex;
+  justify-content: space-around;
+}
+
+table {
+    display: flex;
+    border: 2px;
+    border-style: groove;
+    border-radius: 20px;
+    table-layout: fixed;
+}
+
+.myndir {
+    display: flex;
+    overflow: scroll;
+}
+
+.myndir img {
+    width: 100px;
+    padding: 10px;
+}
